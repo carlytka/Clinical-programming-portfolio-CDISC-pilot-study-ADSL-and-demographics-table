@@ -72,4 +72,4 @@ The structure of `01_adsl.R` follows the ADSL template that ships with {admiral}
 
 ## Author
 
-Carlos Daniel Jimenez Anaya · Biomedical Engineer, M.Sc. in Biological Sciences · [cd.jimenez\@uniandes.edu.co](mailto:cd.jimenez@uniandes.edu.co){.email}
+Carlos Daniel Jimenez Anaya · Biomedical Engineer, M.Sc. in Biological Sciences · [cd.jimenez\@uniandes.edu.co](mailto:cd.jimenez@uniandes.edu.co)
